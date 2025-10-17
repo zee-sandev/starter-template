@@ -1,0 +1,19 @@
+{
+  "apps/web/**/*.{js,ts,tsx}": [
+    "cd apps/web && pnpm lint:fix",
+    "prettier --write"
+  ],
+  "packages/ui/**/*.{js,ts,tsx}": [
+    "cd packages/ui && pnpm lint:fix",
+    "prettier --write"
+  ],
+  "packages/eslint-config/**/*.{js,ts,tsx}": [
+    "cd packages/eslint-config && pnpm lint:fix",
+    "prettier --write"
+  ],
+  "packages/typescript-config/**/*.{js,ts,tsx}": [
+    "cd packages/typescript-config && pnpm lint",
+    "prettier --write"
+  ],
+  "*.{js,ts,tsx,json,md,css,scss}": ["prettier --write"]
+}
